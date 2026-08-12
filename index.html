@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Infinity Search AI - intelligent AI-powered search">
+  <title>Infinity Search AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="sidebarOverlay" class="sidebar-overlay"></div>
+
+  <aside id="sidebar" class="sidebar">
+    <div class="brand"><span class="brand-mark">∞</span><span>Infinity Search</span></div>
+    <nav>
+      <a href="#" class="nav-item active">⌂ Home</a>
+      <a href="#" class="nav-item">✦ AI Search</a>
+      <a href="#" class="nav-item">▣ Research</a>
+      <a href="#" class="nav-item">◈ Compare</a>
+      <a href="#" class="nav-item">◉ News</a>
+    </nav>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <button id="mobileMenu" class="icon-btn" aria-label="Open menu">☰</button>
+      <div class="top-spacer"></div>
+      <button id="themeBtn" class="icon-btn" aria-label="Toggle theme">☼</button>
+    </header>
+
+    <section class="hero">
+      <div class="badge">∞ AI SEARCH ENGINE</div>
+      <h1>Search smarter.<br><span>Think deeper.</span></h1>
+      <p class="subtitle">Ask anything. Get intelligent answers, research, comparisons and source-backed results.</p>
+
+      <div class="search-box">
+        <div class="search-row">
+          <span class="search-icon">⌕</span>
+          <input id="searchInput" type="text" placeholder="Ask anything..." autocomplete="off">
+          <button id="voiceBtn" class="input-btn" aria-label="Voice search">🎙</button>
+          <button id="imageBtn" class="input-btn" aria-label="Image search">▧</button>
+          <button id="searchBtn" class="search-btn">Search</button>
+        </div>
+        <div class="search-tools">
+          <div class="modes">
+            <button class="mode-btn active" data-mode="quick">⚡ Quick</button>
+            <button class="mode-btn" data-mode="deep">◈ Deep</button>
+            <button class="mode-btn" data-mode="research">⌘ Research</button>
+          </div>
+          <div class="upload-tools">
+            <button id="fileBtn" class="small-btn">📎 File</button>
+          </div>
+        </div>
+      </div>
+
+      <input id="fileInput" type="file" hidden>
+      <input id="imageInput" type="file" accept="image/*" hidden>
+
+      <div class="examples">
+        <span>Try:</span>
+        <button class="example-btn">Explain quantum computing simply</button>
+        <button class="example-btn">Best AI tools in 2026</button>
+        <button class="example-btn">How does the internet work?</button>
+      </div>
+    </section>
+
+    <section class="features">
+      <button class="feature-card" data-feature="research"><span>🔬</span><strong>Deep Research</strong><small>Analyze topics in depth</small></button>
+      <button class="feature-card" data-feature="compare"><span>⚖️</span><strong>Compare</strong><small>Compare options intelligently</small></button>
+      <button class="feature-card" data-feature="news"><span>📰</span><strong>Latest News</strong><small>Find current information</small></button>
+      <button class="feature-card" data-feature="shopping"><span>🛍️</span><strong>Shopping</strong><small>Compare products</small></button>
+      <button class="feature-card" data-feature="coding"><span>💻</span><strong>Coding</strong><small>Build and debug code</small></button>
+      <button class="feature-card" data-feature="documents"><span>📄</span><strong>Documents</strong><small>Analyze your files</small></button>
+    </section>
+
+    <section id="resultsSection" class="results hidden">
+      <div class="results-head">
+        <div>
+          <span class="eyebrow">AI ANSWER</span>
+          <h2 id="resultsTitle">Search</h2>
+        </div>
+        <button id="newSearchBtn" class="small-btn">＋ New search</button>
+      </div>
+
+      <div class="answer-card">
+        <div id="answerContent"></div>
+        <div class="answer-actions">
+          <button id="copyAnswerBtn" class="small-btn">Copy</button>
+          <button id="shareAnswerBtn" class="small-btn">Share</button>
+          <button class="feedback-btn small-btn">👍</button>
+          <button class="feedback-btn small-btn">👎</button>
+        </div>
+      </div>
+
+      <div class="result-grid">
+        <div class="panel">
+          <h3>Sources</h3>
+          <div id="sourcesList"></div>
+        </div>
+        <div class="panel">
+          <h3>Web results</h3>
+          <div id="webResultsList"></div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h3>Related questions</h3>
+        <div id="relatedQuestions" class="related-list"></div>
+      </div>
+
+      <div class="followup">
+        <input id="followupInput" type="text" placeholder="Ask a follow-up question...">
+        <button id="followupBtn" class="search-btn">Ask</button>
+      </div>
+    </section>
+
+    <footer>Infinity Search AI · Frontend V1</footer>
+  </main>
+
+  <div id="toast" class="toast"><span id="toastMessage"></span></div>
+  <script src="script.js"></script>
+</body>
+</html>
