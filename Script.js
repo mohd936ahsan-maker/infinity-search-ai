@@ -92,8 +92,8 @@ function startSearch(q=null){
 
 async function searchWithAPI(q){
   try{
-    const url=WORKER_URL+"/api/search?q="+encodeURIComponent(q);
-
+    
+const url="https://tight-mode-c16c.mohd936ahsan.workers.dev/api/search?q="+encodeURIComponent(q);
     const response=await fetch(url);
 
     const data=await response.json();
